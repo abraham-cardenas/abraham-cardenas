@@ -19,6 +19,22 @@ Here are some ideas to get you started:
   />
 </div>
 
+<div align="center">
+
+  <a href="https://abraham-cardenas.github.io/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20my%20website-22D3EE?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
+
+  <a href="https://www.linkedin.com/in/abrahamcardenaslinkprofecional">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+
+  <a href="mailto:abrahamcar098@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20me-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+
+</div>
+
 ---
 
 ## 👨‍💻 About me | Sobre mí
